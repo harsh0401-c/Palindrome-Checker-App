@@ -1,13 +1,27 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+/**
+ * UC1: Application Entry & Welcome Message
+ * Goal: Display a welcome message and app details at startup.
+ */
+    class UseCase1PalindromeCheckerApp {
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
+        // The 'static' keyword allows JVM to call this without creating an object
+        public static void main(String[] args) {
+
+            // Console Output using System.out.println()
+            System.out.println("============================================");
+            System.out.println("   Welcome to Palindrome Checker App!       ");
+            System.out.println("============================================");
+
+            // Application Details
+            System.out.println("Application Name: Palindrome Checker");
+            System.out.println("Version         : 1.0.0");
+            System.out.println("Status          : Initializing...");
+            System.out.println("--------------------------------------------");
+
+            System.out.println("Program is ready for palindrome processing.");
+        }
     }
 }
